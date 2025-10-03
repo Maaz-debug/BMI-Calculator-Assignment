@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMI calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="calculator">
+    <div class="icon">🏋️‍♂️</div>
+    <h2>BMI Calculator</h2>
+    <input type="number" placeholder="Enter weight (kg)" id="weight">
+    <input type="number" placeholder="Enter height (cm)" id="height">
+    <button onclick="calculateBMI()">Calculate BMI</button>
+    <div class="progress-container">
+      <div class="progress-bar" id="progress"></div>
+    </div>
+
+    <div class="labels">
+      <span>💧 Underweight</span>
+      <span>🍏 Normal</span>
+      <span>🍔 Overweight</span>
+      <span>⚠️ Obese</span>
+    </div>
+
+    <div class="result" id="result"> --
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
